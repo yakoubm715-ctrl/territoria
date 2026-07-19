@@ -1,0 +1,6 @@
+{
+  "name": "TerritorIA",
+  "description": "Intelligent Geospatial Decision-Support Platform for Historic Preservation Plans",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
